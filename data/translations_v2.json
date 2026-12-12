@@ -3400,5 +3400,41 @@
     "parent_category": "dev",
     "sub_category": "automation",
     "category_reason": "基于仓库名称、描述、语言和 topics 的规则分类。"
+  },
+  "51bodila/all-uncensored-ai": {
+    "cn_name": "all-uncensored-ai",
+    "cn_desc": "all-uncensored-ai：Your own uncensored AI on your computer or phone. One command checks your device, picks th",
+    "purpose": "用于开发工具场景下的自动化与效率需求，帮助用户快速验证项目能力。",
+    "value": "可通过 README、Releases 或示例快速判断可用性，适合收藏、试跑或二次开发。",
+    "parent_category": "dev",
+    "sub_category": "automation",
+    "category_reason": "基于仓库名称、描述、语言和 topics 的规则分类。"
+  },
+  "skuza-oss/vodka": {
+    "cn_name": "vodka",
+    "cn_desc": "vodka：VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launche",
+    "purpose": "用于开发工具场景下的自动化与效率需求，帮助用户快速验证项目能力。",
+    "value": "可通过 README、Releases 或示例快速判断可用性，适合收藏、试跑或二次开发。",
+    "parent_category": "dev",
+    "sub_category": "automation",
+    "category_reason": "基于仓库名称、描述、语言和 topics 的规则分类。"
+  },
+  "Lemxy/WinRust": {
+    "cn_name": "WinRust",
+    "cn_desc": "WinRust：Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk ",
+    "purpose": "用于开发工具场景下的自动化与效率需求，帮助用户快速验证项目能力。",
+    "value": "可通过 README、Releases 或示例快速判断可用性，适合收藏、试跑或二次开发。",
+    "parent_category": "dev",
+    "sub_category": "automation",
+    "category_reason": "基于仓库名称、描述、语言和 topics 的规则分类。"
+  },
+  "pierridotite/mobile-agent-testers": {
+    "cn_name": "mobile-agent-testers",
+    "cn_desc": "mobile-agent-testers：AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and A",
+    "purpose": "用于开发工具场景下的自动化与效率需求，帮助用户快速验证项目能力。",
+    "value": "可通过 README、Releases 或示例快速判断可用性，适合收藏、试跑或二次开发。",
+    "parent_category": "dev",
+    "sub_category": "automation",
+    "category_reason": "基于仓库名称、描述、语言和 topics 的规则分类。"
   }
 }
