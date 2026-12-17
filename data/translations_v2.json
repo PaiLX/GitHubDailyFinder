@@ -3490,5 +3490,32 @@
     "parent_category": "dev",
     "sub_category": "automation",
     "category_reason": "基于仓库名称、描述、语言和 topics 的规则分类。"
+  },
+  "saadkamal/opensky": {
+    "cn_name": "opensky",
+    "cn_desc": "opensky：The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control y",
+    "purpose": "用于开发工具场景下的自动化与效率需求，帮助用户快速验证项目能力。",
+    "value": "可通过 README、Releases 或示例快速判断可用性，适合收藏、试跑或二次开发。",
+    "parent_category": "dev",
+    "sub_category": "automation",
+    "category_reason": "基于仓库名称、描述、语言和 topics 的规则分类。"
+  },
+  "anshpay/simbox": {
+    "cn_name": "simbox",
+    "cn_desc": "simbox：Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, out",
+    "purpose": "用于开发工具场景下的自动化与效率需求，帮助用户快速验证项目能力。",
+    "value": "可通过 README、Releases 或示例快速判断可用性，适合收藏、试跑或二次开发。",
+    "parent_category": "dev",
+    "sub_category": "automation",
+    "category_reason": "基于仓库名称、描述、语言和 topics 的规则分类。"
+  },
+  "clipy-recorder/clipy": {
+    "cn_name": "clipy",
+    "cn_desc": "clipy：Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude",
+    "purpose": "用于开发工具场景下的自动化与效率需求，帮助用户快速验证项目能力。",
+    "value": "可通过 README、Releases 或示例快速判断可用性，适合收藏、试跑或二次开发。",
+    "parent_category": "dev",
+    "sub_category": "automation",
+    "category_reason": "基于仓库名称、描述、语言和 topics 的规则分类。"
   }
 }
