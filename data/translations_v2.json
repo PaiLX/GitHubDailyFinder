@@ -3688,5 +3688,59 @@
     "parent_category": "dev",
     "sub_category": "automation",
     "category_reason": "基于仓库名称、描述、语言和 topics 的规则分类。"
+  },
+  "wind-green-sea-1/softether-vpn-client": {
+    "cn_name": "softether-vpn-client",
+    "cn_desc": "softether-vpn-client：For remote workers who need secure corporate network access, SoftEther VPN Client is the W",
+    "purpose": "用于测试安全场景下的隐私与网络需求，帮助用户快速验证项目能力。",
+    "value": "可通过 README、Releases 或示例快速判断可用性，适合收藏、试跑或二次开发。",
+    "parent_category": "test",
+    "sub_category": "privacy",
+    "category_reason": "基于仓库名称、描述、语言和 topics 的规则分类。"
+  },
+  "techriv3rapp1991/fortinet-forticlient-vpn": {
+    "cn_name": "fortinet-forticlient-vpn",
+    "cn_desc": "fortinet-forticlient-vpn：FortiClient VPN is an endpoint client that establishes encrypted remote access tunnels to ",
+    "purpose": "用于测试安全场景下的隐私与网络需求，帮助用户快速验证项目能力。",
+    "value": "可通过 README、Releases 或示例快速判断可用性，适合收藏、试跑或二次开发。",
+    "parent_category": "test",
+    "sub_category": "privacy",
+    "category_reason": "基于仓库名称、描述、语言和 topics 的规则分类。"
+  },
+  "tc4dy/CVE-2026-98432-PoC-Exploit": {
+    "cn_name": "CVE-2026-98432-PoC-Exploit",
+    "cn_desc": "CVE-2026-98432-PoC-Exploit：CVE-2026-98432 (CVSS 9.8) Linux IPv4 TCP use-after-free Red/Blue team toolkit. Kernel expo",
+    "purpose": "用于测试安全场景下的安全研究需求，帮助用户快速验证项目能力。",
+    "value": "可通过 README、Releases 或示例快速判断可用性，适合收藏、试跑或二次开发。",
+    "parent_category": "test",
+    "sub_category": "security",
+    "category_reason": "基于仓库名称、描述、语言和 topics 的规则分类。"
+  },
+  "Armur-Ai/Pentest-Swarm-AI": {
+    "cn_name": "Pentest-Swarm-AI",
+    "cn_desc": "Pentest-Swarm-AI：Open-source AI penetration testing tool — a swarm of autonomous AI hackers that exploit yo",
+    "purpose": "用于测试安全场景下的安全研究需求，帮助用户快速验证项目能力。",
+    "value": "可通过 README、Releases 或示例快速判断可用性，适合收藏、试跑或二次开发。",
+    "parent_category": "test",
+    "sub_category": "security",
+    "category_reason": "基于仓库名称、描述、语言和 topics 的规则分类。"
+  },
+  "hashgraph-online/blood-scanner": {
+    "cn_name": "blood-scanner",
+    "cn_desc": "blood-scanner：Security scanner and linter for the Blood programming language (blood-lang). Static analys",
+    "purpose": "用于测试安全场景下的安全研究需求，帮助用户快速验证项目能力。",
+    "value": "可通过 README、Releases 或示例快速判断可用性，适合收藏、试跑或二次开发。",
+    "parent_category": "test",
+    "sub_category": "security",
+    "category_reason": "基于仓库名称、描述、语言和 topics 的规则分类。"
+  },
+  "context-dot-dev/blood-browser": {
+    "cn_name": "blood-browser",
+    "cn_desc": "blood-browser：A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright,",
+    "purpose": "用于开发工具场景下的自动化与效率需求，帮助用户快速验证项目能力。",
+    "value": "可通过 README、Releases 或示例快速判断可用性，适合收藏、试跑或二次开发。",
+    "parent_category": "dev",
+    "sub_category": "automation",
+    "category_reason": "基于仓库名称、描述、语言和 topics 的规则分类。"
   }
 }
