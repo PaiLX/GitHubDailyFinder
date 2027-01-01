@@ -3742,5 +3742,32 @@
     "parent_category": "dev",
     "sub_category": "automation",
     "category_reason": "基于仓库名称、描述、语言和 topics 的规则分类。"
+  },
+  "DeadInternetStudios/wet-pixels": {
+    "cn_name": "wet-pixels",
+    "cn_desc": "wet-pixels：Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any gam",
+    "purpose": "用于开发工具场景下的自动化与效率需求，帮助用户快速验证项目能力。",
+    "value": "可通过 README、Releases 或示例快速判断可用性，适合收藏、试跑或二次开发。",
+    "parent_category": "dev",
+    "sub_category": "automation",
+    "category_reason": "基于仓库名称、描述、语言和 topics 的规则分类。"
+  },
+  "zhinea/tinydroid": {
+    "cn_name": "tinydroid",
+    "cn_desc": "tinydroid：An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a",
+    "purpose": "用于开发工具场景下的自动化与效率需求，帮助用户快速验证项目能力。",
+    "value": "可通过 README、Releases 或示例快速判断可用性，适合收藏、试跑或二次开发。",
+    "parent_category": "dev",
+    "sub_category": "automation",
+    "category_reason": "基于仓库名称、描述、语言和 topics 的规则分类。"
+  },
+  "everettjf/PocketNT": {
+    "cn_name": "PocketNT",
+    "cn_desc": "PocketNT：Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit ",
+    "purpose": "用于开发工具场景下的自动化与效率需求，帮助用户快速验证项目能力。",
+    "value": "可通过 README、Releases 或示例快速判断可用性，适合收藏、试跑或二次开发。",
+    "parent_category": "dev",
+    "sub_category": "automation",
+    "category_reason": "基于仓库名称、描述、语言和 topics 的规则分类。"
   }
 }
